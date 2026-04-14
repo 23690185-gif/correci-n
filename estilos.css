@@ -1,0 +1,148 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+/* CONTENEDOR PRINCIPAL */
+#contenedor {
+    width: 1000px;
+    margin: 20px auto; 
+    min-height: 900px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3); 
+    background-color: white;
+    overflow: hidden; /* Evita que los floats hijos se salgan */
+}
+
+/* HEADER: Logo y Slogan con Flexbox */
+header {
+    width: 100%;
+    height: 150px;
+    display: flex; /* Alinea logo y slogan horizontalmente */
+}
+
+#logo {
+    background-color: #f8f9fa;
+    width: 200px;
+    height: 150px;
+    border-right: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+#logo img {
+    max-width: 90%;
+    max-height: 90%;
+    transition: transform 0.5s ease;
+}
+
+#logo img:hover {
+    transform: scale(1.1) rotate(3deg);
+}
+
+#slogan {
+    background-color: #0056b3;
+    flex-grow: 1; /* Ocupa todo el espacio restante */
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#slogan p {
+    margin: 0;
+    text-align: center;
+    font-family: 'Georgia', serif;
+    font-size: 42px;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* NAVEGACIÓN */
+nav {
+    clear: both; 
+    background: #212529;
+    display: flex;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 14px;
+    color: white;
+    padding: 15px 30px; 
+    transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #343a40;
+    color: #00d4ff;
+}
+
+/* ASIDE: Barra lateral */
+aside {
+    background-color: #e9ecef;
+    width: 250px;
+    min-height: 550px;
+    float: left;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    padding: 25px; 
+}
+
+aside h3 {
+    margin-bottom: 15px;
+    color: #0056b3;
+}
+
+/* SECTION: Contenido principal */
+section {
+    background-color: #ffffff;
+    width: 750px;
+    min-height: 550px;
+    float: right;
+    font-size: 16px;
+    color: #222;
+    padding: 40px; 
+}
+
+section h1 {
+    color: #0056b3;
+    margin-bottom: 20px;
+}
+
+.imagen-central {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.imagen-central img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* FOOTER */
+footer {
+    background-color: #212529;
+    color: #adb5bd;
+    clear: both; /* Muy importante para limpiar los floats de arriba */
+    padding: 25px 0;
+    text-align: center;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 5px 0;
+}
